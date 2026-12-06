@@ -8,8 +8,8 @@
     aws_region: "us-west-1"
     vpc_id: "vpc-090b53a8a10e9208d" # Replace with your target VPC ID
     subnet_id: "subnet-0de5cd320f489a40c" # Replace with your target Subnet ID
-    sg_name: "new-sg-pro"
-    instance_name: "server-pipeline"
+    sg_name: "new-sg-pro1"
+    instance_name: "app-srv"
     instance_type: "t3.micro"
     ami_id: "ami-0d6de9f122494126b" # Ensure AMI exists in your chosen region
     key_name: "california-pra" # Must already exist in AWS EC2
