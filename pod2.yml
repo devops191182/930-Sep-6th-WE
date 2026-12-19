@@ -1,0 +1,23 @@
+---
+- name: Create Pod on Minikube
+  hosts: k8s
+  gather_facts: false
+
+  tasks:
+    - name: Create Ubuntu Pod
+      kubernetes.core.k8s:
+        kubeconfig: /home/ubuntu/.kube/config
+        state: present
+        definition:
+          apiVersion: v1
+          kind: Pod
+          metadata:
+            name: pod-2
+            namespace: default
+          spec:
+            containers:
+              - name: croma-cont-01
+                image: ubuntu:latest
+                command:
+                  - sleep
+                  - "3600"
