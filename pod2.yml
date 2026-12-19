@@ -12,11 +12,11 @@
           apiVersion: v1
           kind: Pod
           metadata:
-            name: pod-3
+            name: abhi-pod-1
             namespace: default
           spec:
             containers:
-              - name: croma-cont-01
+              - name: angel-cont-01
                 image: ubuntu:latest
                 command:
                   - sleep
