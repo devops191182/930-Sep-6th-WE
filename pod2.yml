@@ -12,11 +12,11 @@
           apiVersion: v1
           kind: Pod
           metadata:
-            name: ankit-pod-1
+            name: nginx-pod-2
             namespace: default
           spec:
             containers:
-              - name: prity-cont-01
+              - name: cont-01
                 image: ubuntu:latest
                 command:
                   - sleep
