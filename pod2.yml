@@ -12,7 +12,7 @@
           apiVersion: v1
           kind: Pod
           metadata:
-            name: nginx-pod-2
+            name: croma-pod
             namespace: default
           spec:
             containers:
